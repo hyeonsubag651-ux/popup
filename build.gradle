@@ -3,4 +3,5 @@ android {
     namespace 'com.example.popup'
     compileSdk 34
     defaultConfig { applicationId 'com.example.popup'; minSdk 26; targetSdk 34; versionCode 1; versionName '1.0' }
+    buildTypes { debug { debuggable false } }
 }
